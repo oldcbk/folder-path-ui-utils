@@ -1,0 +1,11 @@
+{
+  "name": "com.github.oldcbk.folder-path-ui-utils",
+  "version": "1.0.0",
+  "displayName": "Folder Path UI Utils",
+  "unity": "2022.3",
+  "description": "FolderField - UIElement for Editor\nset/get folder path string in Assets\n\nFolderPathAttribute - PropertyAttribute\nshow folder select UI for a string field\n\nFolderPath - Type of field\nshow FolderField, with a value change callback",
+  "author": {
+    "name": "oldcbk",
+    "email": "1804488625@qq.com"
+  }
+}

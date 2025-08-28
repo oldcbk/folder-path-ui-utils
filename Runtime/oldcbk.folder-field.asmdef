@@ -1,0 +1,14 @@
+{
+    "name": "oldcbk.folder-path-ui-utils",
+    "rootNamespace": "oldcbk.FolderPathUIUtils",
+    "references": [],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
